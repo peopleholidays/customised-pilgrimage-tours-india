@@ -4,6 +4,16 @@
 
 People Holidays plans premium pilgrimage tours and yatra packages across India and the Himalayas for NRIs and global devotees. We are a travel consultancy and travel agency in Mulund West Mumbai and we have been in travel since 2000. We plan premium yatras only. Every yatra is planned around you and your family with temple darshan guided from start to finish.
 
+## Planning a family pilgrimage
+
+For families arranging a yatra from abroad, start with travel dates, the pace of each visit and how everyone will meet.
+
+| Service | What you can do with the guide |
+|---|---|
+| [Senior citizen holidays](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md) | Check walking distances, access and rest time |
+| [NRI travel planning in India](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
+| [Multigenerational family holidays](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/multigenerational-family-holidays.md) | Plan a day for grandparents, parents and children |
+
 ## What premium means with People Holidays
 
 * **Hotels:** mostly four star and five star hotels
