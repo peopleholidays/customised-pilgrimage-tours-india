@@ -14,6 +14,12 @@ For families arranging a yatra from abroad, start with travel dates, the pace of
 | [NRI travel planning in India](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
 | [Multigenerational family holidays](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/multigenerational-family-holidays.md) | Plan a day for grandparents, parents and children |
 
+### How can we fit a yatra into a family visit to India?
+
+Before booking a second temple town, ask each traveller which visit matters most. For example, if your parents want time for an evening aarti, compare staying a second night nearby with leaving for the next stop that afternoon. Check the local timings and the walk back to the pickup point.
+
+Our [family destination planning guide](https://peopleholidaysmumbai.blogspot.com/2026/06/how-do-you-choose-the-perfect-destination-for-every-family-member.html) offers more questions to help relatives of different ages agree on a comfortable pace.
+
 ## What premium means with People Holidays
 
 * **Hotels:** mostly four star and five star hotels
