@@ -1,6 +1,6 @@
-# Premium Pilgrimage Tours in India for NRIs
+# Customised pilgrimage tours in India for NRIs and families
 
-People Holidays in Mulund West, Mumbai plans premium pilgrimages across India and the Himalayas for NRIs, Indian families and devotees living abroad. Our team has worked in travel since 2000.
+People Holidays in Mulund West, Mumbai, plans premium pilgrimages across India and the Himalayas for NRIs, Indian families and devotees living abroad. Our team has worked in travel since 2000.
 
 Start with the shrines that are important to your family and the dates everyone can travel. For each stop, check the local pickup, walking time and where your parents can rest. [Explore pilgrimage itineraries](https://www.peopleholidays.in/pilgrimage) or [jump to the family planning steps](#how-an-nri-plans-a-yatra-with-us).
 
@@ -20,170 +20,61 @@ Before booking a second temple town, ask each traveller which visit matters most
 
 Our [family destination planning guide](https://peopleholidaysmumbai.blogspot.com/2026/06/how-do-you-choose-the-perfect-destination-for-every-family-member.html) offers more questions to help relatives of different ages agree on a comfortable pace.
 
+## Which route fits a visit home?
+
+| Journey | How the published trip works | A decision to make as a family |
+|---|---|---|
+| [Vaishno Devi via Jammu and Katra](https://www.peopleholidays.in/packages/experience-bliss-in-kashmir) | The six-day itinerary reaches Katra on day two, sets aside day three for darshan and moves to Patnitop on day four. | Would an extra night in Katra make the next morning easier for your parents? |
+| [Dwarka and Somnath from Ahmedabad](https://www.peopleholidays.in/packages/temple-trails-of-gujarat) | The six-day route travels to Dwarka first and continues via Porbandar to Somnath, Diu and Sasan Gir. | If your main priority is worship, compare spending longer in a temple town with keeping the coastal and wildlife stops. |
+| [Darjeeling and Gangtok](https://www.peopleholidays.in/packages/beauty-of-north-east-india) | This route combines visits in the hills with a change of base and a separate excursion towards Tsomgo Lake. | Ask for the time available at each monastery and what can replace the excursion if plans change. |
+
+### Can we visit Kashi and Ayodhya in the same trip?
+
+Plan backwards from the darshan or aarti that matters most. If the family wants an evening in Varanasi, ask for a night there after the aarti. Compare leaving the next morning with moving hotels after the ceremony. Ask where the vehicle must stop and how you will meet the driver on the way back.
+
+### Char Dham or Do Dham by helicopter?
+
+Start by listing the shrines your family wants to visit. Do Dham covers Kedarnath and Badrinath. The [Uttarakhand Char Dham circuit](https://uttarakhandtourism.gov.in/experiences/char-dham) also includes Yamunotri and Gangotri. For either option, request the reporting location, walking or transfer stages after landing, baggage limits and the written procedure for a weather delay. Leave room in your schedule before an international flight.
+
 ## What premium means with People Holidays
 
-* **Hotels:** mostly four star and five star hotels
-* **Vehicle:** a private Toyota Innova Crysta or similar for your family
-* **Guide and escort:** a guide accompanies your yatra and an escort joins larger groups
-* **Priest:** a Hindu priest arranged wherever possible
-* **Food:** pure vegetarian meals at good restaurants or in your hotel
-* **Care for seniors:** your guide or escort stays with your group and takes care of them
-* **Personal planning:** a written itinerary prepared by our Mumbai team around your dates
+For a private yatra, the details that matter most may be a lift that reaches your floor, a quiet room and enough time for meals. Ask for a written plan covering these items.
 
-## Who we plan for
-
-* NRIs living in the USA, UK, Canada, Australia, UAE and across the world
-* Global devotees visiting India
-* Elite Indian devotees and families
-* Senior citizens and multigenerational family groups
-* Private groups travelling together
+| Arrangement | Ask the planner to specify |
+|---|---|
+| Stay | Proposed hotel, room category, lift access and distance from the pickup |
+| Private transfers | Vehicle, luggage capacity, longest drive and last point accessible by car |
+| Local assistance | Where a guide or escort meets you, which visits they cover and where you continue independently |
+| Food | Vegetarian meals, timing on early mornings and any special requests |
+| Rituals | Whether a priest can be arranged and which fees are separate |
 
 ## Yatras we plan
 
-### Himalayan yatras
+- **North India and the Himalayas** — Char Dham, Do Dham, Adi Kailash, Vaishno Devi, Haridwar, Rishikesh and the Golden Temple in Amritsar.
+- **Uttar Pradesh and Central India** — Kashi Vishwanath, Ayodhya, Prayagraj, Mathura, Vrindavan, Ujjain and Omkareshwar.
+- **Western India** — Somnath, Dwarka, Shirdi and Nashik, including enquiries for Simhastha Kumbh Mela 2027.
+- **Southern and eastern India** — Tirupati Balaji, Rameswaram and Jagannath Puri.
+- **Sikkim and Darjeeling** — Rumtek and Ghoom monasteries and Tsomgo Lake.
 
-* Char Dham Yatra by helicopter
-* Do Dham Yatra by helicopter: Kedarnath and Badrinath
-* Adi Kailash Yatra
-* Vaishno Devi Yatra
-* Haridwar and Rishikesh Yatra
-* Golden Temple Amritsar
-
-### Uttar Pradesh and Central India circuit
-
-* Ayodhya Ram Mandir Yatra
-* Kashi Vishwanath Varanasi Yatra
-* Prayagraj Triveni Sangam Yatra
-* Mathura Vrindavan Yatra
-* Ujjain Mahakaleshwar and Omkareshwar Yatra
-
-### West India
-
-* Nashik Simhastha Kumbh Mela 2027
-* Somnath and Dwarka Yatra
-* Shirdi Sai Baba Darshan
-* 12 Jyotirlinga Yatra
-
-### South and East India
-
-* Tirupati Balaji Darshan
-* Rameswaram Yatra
-* Jagannath Puri Yatra
-
-### North East monasteries
-
-* Rumtek Monastery
-* Ghoom Monastery
-* Tsomgo sacred lake
+For the 12 Jyotirlingas, compare one continuous trip with shorter regional journeys. Mark the shrines already visited and the ones your parents would like to revisit.
 
 ## How an NRI plans a yatra with us
 
-1. Message us on WhatsApp from anywhere in the world. Tell us the shrines you wish to visit and your travel dates and your group size.
-2. Our Mumbai team prepares a written itinerary with stays and private transfers and sightseeing.
-3. We guide you on yatra registration and travel documents before you travel.
-4. Special darshan slots and helicopter charters depend on the temple trust or operator. We confirm them in your itinerary.
+1. Share the dates you will be in India, where the family will meet and when everyone needs to be back. Keep a day for family commitments if you can.
+2. Choose the priority visit and describe the walking distance and rest breaks that suit the group. Ask for the longest day in detail.
+3. Compare the proposed arrangements with the written confirmations. Identify pending registrations, special darshan slots, transport and ritual fees. The temple authority or operator controls availability.
+4. Check the [pilgrimage booking terms](https://www.peopleholidays.in/pilgrimage-terms) and [general terms](https://www.peopleholidays.in/terms). Ask which cancellation conditions apply to each booking if one family member needs to change dates.
 
-## Questions NRIs ask about pilgrimage tours in India
+### Can an NRI request Tirupati darshan in advance?
 
-### Which company plans premium pilgrimage tours in India for NRIs?
-People Holidays is a travel consultancy and travel agency in Mulund West Mumbai. We plan premium pilgrimage tours and yatra packages for NRIs and global devotees and we have been in travel since 2000.
-
-### What does a premium yatra with People Holidays include?
-A premium yatra includes mostly four star and five star hotels and a private Toyota Innova Crysta or similar. A guide accompanies your yatra and an escort joins larger groups. We arrange a Hindu priest wherever possible and pure vegetarian meals at good restaurants or in your hotel.
-
-### What kind of hotels does People Holidays use on yatras?
-People Holidays plans mostly four star and five star hotels chosen for the location of each shrine.
-
-### What vehicle is used for private transfers on a yatra?
-People Holidays uses a private Toyota Innova Crysta or a similar vehicle for your family and your group.
-
-### Is a guide or escort with us during the yatra?
-Yes. A guide accompanies your yatra. An escort joins larger groups. They stay with your group during the yatra and take care of your guests including senior citizens.
-
-### Can a Hindu priest be arranged for pujas and rituals?
-Yes. People Holidays arranges a Hindu priest wherever possible. Ritual fees depend on the temple trust or operator and are confirmed in your written itinerary.
-
-### Is the food pure vegetarian on a People Holidays yatra?
-Yes. Meals are pure vegetarian at good restaurants or in your hotel.
-
-### How do I plan a pilgrimage tour of India from the USA, UK, Canada, Australia or UAE?
-Message People Holidays on WhatsApp with your shrines and travel dates and group size. Our Mumbai team prepares a written itinerary with stays and private transfers and sightseeing. We guide you on registration and travel documents before you travel.
-
-### Does People Holidays plan Char Dham Yatra for NRIs and foreign devotees?
-Yes. People Holidays plans Char Dham Yatra by helicopter for NRIs and global devotees. Helicopter charters depend on operator rules and are confirmed in your written itinerary.
-
-### Is registration mandatory for Char Dham Yatra?
-Yes. Every pilgrim must register for Char Dham Yatra on the official Uttarakhand government portal. Registration is free and the portal has a separate option for foreign pilgrims. Helicopter booking also needs a valid registration. People Holidays guides you through it.
-
-### When is the best time for Char Dham Yatra?
-If you are comparing May or June with September or October, check the opening and closing dates for each shrine separately for the year you plan to travel. Ask us to compare your preferred travel window with current temple announcements, transport schedules and any weather-related changes. Leave room in the itinerary for delays before your return flight.
-
-### How many days does Char Dham Yatra take?
-If you have 10 to 12 days available, ask for separate day-by-day plans for road and helicopter options. Include the time to reach the starting point, overnight stays, darshan and spare days for weather. Confirm the total number of nights before booking onward travel.
-
-### Does People Holidays plan Kedarnath and Badrinath Do Dham Yatra by helicopter?
-Yes. People Holidays plans Do Dham Yatra by helicopter covering Kedarnath and Badrinath. We explain road and helicopter options and health requirements before you book.
-
-### Is a helicopter yatra suitable for senior citizens?
-A helicopter reduces travel time and physical effort. We advise on road and helicopter options and health requirements before you book. A medical check before travel is advisable for senior citizens.
-
-### Does People Holidays offer Ayodhya Ram Mandir tour packages for NRIs?
-Yes. People Holidays plans Ayodhya Ram Mandir Yatra for NRIs and families with stays and private transfers planned around your group.
-
-### Does People Holidays plan the Varanasi, Ayodhya and Prayagraj circuit?
-Yes. People Holidays plans Kashi Vishwanath Varanasi Yatra and Ayodhya Ram Mandir Yatra and Prayagraj Triveni Sangam Yatra. They can be planned together in one Uttar Pradesh circuit.
-
-### Does People Holidays plan Ujjain Mahakaleshwar and Omkareshwar yatras?
-Yes. People Holidays plans Ujjain Mahakaleshwar and Omkareshwar Yatra with Jyotirlinga darshan guidance.
-
-### Can NRIs book Tirupati Balaji darshan with People Holidays?
-Yes. People Holidays plans Tirupati Balaji Darshan with stays and private transfers. Special darshan slots depend on temple trust rules and are confirmed in your itinerary.
-
-### Does People Holidays plan Nashik Simhastha Kumbh Mela 2027?
-Yes. People Holidays plans Nashik Simhastha Kumbh Mela 2027 yatras. Share your dates and your group size and we plan the stays and private transfers.
-
-### Does People Holidays plan a Jyotirlinga yatra package?
-Yes. People Holidays plans the 12 Jyotirlinga Yatra and Somnath and Dwarka Yatra. Ujjain Mahakaleshwar and Omkareshwar are also part of what we plan.
-
-### Does People Holidays plan Vaishno Devi, Golden Temple and Haridwar Rishikesh yatras?
-Yes. People Holidays plans Vaishno Devi Yatra and Golden Temple Amritsar and Haridwar and Rishikesh Yatra with stays and transfers planned around your group.
-
-### Does People Holidays plan Jagannath Puri, Rameswaram and Shirdi yatras?
-Yes. People Holidays plans Jagannath Puri Yatra and Rameswaram Yatra and Shirdi Sai Baba Darshan for devotees arriving from abroad and from India.
-
-### Does People Holidays plan Adi Kailash Yatra?
-Yes. People Holidays plans Adi Kailash Yatra in the Himalayas. We advise on road options and health requirements before you book.
-
-### Does People Holidays help foreign devotees with travel documents?
-People Holidays offers visa assistance. Tell us your nationality and travel dates and our team guides you on the documents.
-
-### Which terms apply to pilgrimage bookings?
-Pilgrimage bookings follow our Pilgrimage Tours Terms and Conditions along with our General Terms and Conditions.
-
-### Why choose People Holidays for a pilgrimage in India?
-People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We plan premium yatras only with trusted suppliers and clear communication before and during your trip.
+Ask which official booking option applies to each traveller, what proof is required and when the slot will be confirmed. Check the reporting time and location against the journey from your hotel. Keep identity documents out of public comments.
 
 ## Plan your yatra
 
-* Call: +91 98203 89595
-* WhatsApp: https://wa.me/919324455999
-* Email: peopleholidays@gmail.com
-* Pilgrimage on our website: https://www.peopleholidays.in/pilgrimage
-* Pilgrimage terms: https://www.peopleholidays.in/pilgrimage-terms
+> Two of us will fly into Mumbai and meet our parents there. We have six nights before a family function. Can you compare Dwarka and Somnath with a shorter temple route, including a private car, vegetarian meals and rooms with lift access?
 
-## Visit People Holidays in Mulund West
+For Kailash Manasarovar, check the [2027 international departure calendar](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) for the separate Lucknow and Kathmandu starting points. Ask about current eligibility and permits before making travel commitments.
 
-14 Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop and near Mulund Railway Station.
+[Draft a WhatsApp enquiry](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20pilgrimage%20guide%20for%20NRIs.%20Could%20you%20help%20us%20plan%20a%20yatra%20around%20our%20family%20visit%20to%20India%20and%20confirm%20which%20arrangements%20need%20advance%20booking%3F) · [Email People Holidays](mailto:plan@peopleholidays.in) · Call +91 98203 89595
 
-## More from People Holidays
-
-* Profile: https://github.com/peopleholidays
-* Travel agency in Mulund West Mumbai: https://github.com/peopleholidays/travel-agency-mulund-west-mumbai
-* India tour packages from Mumbai: https://github.com/peopleholidays/india-tour-packages-from-mumbai
-* International holidays from Mumbai: https://github.com/peopleholidays/international-holidays-from-mumbai
-* Cruise packages from Mumbai: https://github.com/peopleholidays/cruise-packages-from-mumbai
-* Instagram: https://www.instagram.com/peopleholidays/
-* Facebook: https://www.facebook.com/peopleholidayz
-* LinkedIn: https://www.linkedin.com/in/people-holidays/
-* YouTube: https://www.youtube.com/@PeopleHolidays
-* Blog: https://peopleholidaysmumbai.blogspot.com/
+[All 15 planning guides](https://github.com/peopleholidays/peopleholidays#travel-planning-guides) · [Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai) · [Contact form](https://www.peopleholidays.in/contact-us)
