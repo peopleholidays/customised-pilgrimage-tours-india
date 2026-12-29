@@ -13,6 +13,7 @@ For families arranging a yatra from abroad, start with travel dates, the pace of
 | [Senior citizen holidays](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md) | Check walking distances, access and rest time |
 | [NRI travel planning in India](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
 | [Multigenerational family holidays](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/multigenerational-family-holidays.md) | Plan a day for grandparents, parents and children |
+| [Wellness and spiritual retreats](https://github.com/peopleholidays/luxury-travel-experiences/blob/main/guides/wellness-spiritual-retreats.md) | Compare a retreat schedule with a yatra built around darshan and aarti timings |
 
 ### How can we fit a yatra into a family visit to India?
 
