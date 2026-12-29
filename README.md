@@ -1,8 +1,8 @@
 # Premium Pilgrimage Tours in India for NRIs
 
-### Luxury Yatra Packages for NRIs, Global Devotees and Elite Indian Devotees by People Holidays
+People Holidays in Mulund West, Mumbai plans premium pilgrimages across India and the Himalayas for NRIs, Indian families and devotees living abroad. Our team has worked in travel since 2000.
 
-People Holidays plans premium pilgrimage tours and yatra packages across India and the Himalayas for NRIs and global devotees. We are a travel consultancy and travel agency in Mulund West Mumbai and we have been in travel since 2000. We plan premium yatras only. Every yatra is planned around you and your family with temple darshan guided from start to finish.
+Start with the shrines that are important to your family and the dates everyone can travel. For each stop, check the local pickup, walking time and where your parents can rest. [Explore pilgrimage itineraries](https://www.peopleholidays.in/pilgrimage) or [jump to the family planning steps](#how-an-nri-plans-a-yatra-with-us).
 
 ## Planning a family pilgrimage
 
@@ -116,10 +116,10 @@ Yes. People Holidays plans Char Dham Yatra by helicopter for NRIs and global dev
 Yes. Every pilgrim must register for Char Dham Yatra on the official Uttarakhand government portal. Registration is free and the portal has a separate option for foreign pilgrims. Helicopter booking also needs a valid registration. People Holidays guides you through it.
 
 ### When is the best time for Char Dham Yatra?
-The temples reopen each year on Akshaya Tritiya in April or May and stay open until about Bhai Dooj in October or November. May and June and September and October are popular months. The monsoon brings rain and landslide risk and helicopter services to Kedarnath pause during the monsoon. Dates change every year so we confirm them for your season.
+If you are comparing May or June with September or October, check the opening and closing dates for each shrine separately for the year you plan to travel. Ask us to compare your preferred travel window with current temple announcements, transport schedules and any weather-related changes. Leave room in the itinerary for delays before your return flight.
 
 ### How many days does Char Dham Yatra take?
-Char Dham Yatra usually takes about 10 to 12 days by road or by helicopter. We add buffer days for weather.
+If you have 10 to 12 days available, ask for separate day-by-day plans for road and helicopter options. Include the time to reach the starting point, overnight stays, darshan and spare days for weather. Confirm the total number of nights before booking onward travel.
 
 ### Does People Holidays plan Kedarnath and Badrinath Do Dham Yatra by helicopter?
 Yes. People Holidays plans Do Dham Yatra by helicopter covering Kedarnath and Badrinath. We explain road and helicopter options and health requirements before you book.
